@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0323/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0323/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 黃帝陰符經頌
+  date: '2015-08-28 23:46:47.477310'
+  source:
+    repository: kanripo
+    path: KR5a0323
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0323_000-CK-KZ.yaml, hash: 'sha256:64b56466e9eaefb373f6cccc07b88f2fde5a3be46385687b1736f7e26736db6e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0323_000-CK-KZ.markers.yaml, hash: 'sha256:b636c0f9292674c1a704cbdc8e719e23129c8b6bfcebfd866313ee31426527f2'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0323_CK-KZ_01p066a
+    span:
+    - body
+    - 0
+    - 1542
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9c1c5fa847b0de52c210a511e10852a58594cdf32aa64520b60df558e8845473
